@@ -53,7 +53,7 @@ import {
   LineChart, Line
 } from 'recharts';
 
-const LOGO_URL = "https://ais-pre-awfv3avjvayaggymk2gcon-139749521758.asia-east1.run.app/logo.png";
+const LOGO_URL = "https://static.wixstatic.com/media/b18d5b_bd6261a5412f4f07be3b5141fb2428ab~mv2.png/v1/fill/w_980,h_980,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/b18d5b_bd6261a5412f4f07be3b5141fb2428ab~mv2.png";
 
 const CompanyLogo = ({ className = "w-full h-full object-cover" }: { className?: string }) => {
   const [error, setError] = useState(false);
